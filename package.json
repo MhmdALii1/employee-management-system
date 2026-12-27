@@ -1,44 +1,43 @@
 {
-  "name": "ems-challenge",
+  "name": "employee-management-system",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
   "scripts": {
     "build": "react-router build",
     "dev": "react-router dev",
     "start": "react-router-serve ./build/server/index.js",
     "typecheck": "react-router typegen && tsc",
-    "setup_db": "node ./scripts/setup_db.js",
-    "seed": "node ./scripts/seed.js"
+    "db:setup": "node db/setup.js",
+    "db:seed": "node db/seed.js"
   },
   "dependencies": {
-    "@preact/signals": "^2.0.1",
-    "@react-router/fs-routes": "^7.1.5",
-    "@react-router/node": "^7.1.5",
-    "@react-router/serve": "^7.1.5",
-    "@schedule-x/events-service": "^2.19.0",
-    "@schedule-x/react": "^2.19.0",
-    "@schedule-x/theme-default": "^2.19.0",
-    "date-fns": "^4.1.0",
-    "isbot": "^5.1.17",
-    "js-yaml": "^4.1.0",
-    "preact": "^10.25.4",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "react-router": "^7.1.5",
-    "sqlite": "^5.1.1",
-    "sqlite3": "^5.1.7"
+    "@preact/signals": "^2.12.0",
+    "@react-router/node": "^7.18.8",
+    "@react-router/serve": "^7.18.8",
+    "@schedule-x/calendar": "^2.36.0",
+    "@schedule-x/events-service": "^2.36.0",
+    "@schedule-x/react": "^2.36.0",
+    "@schedule-x/theme-default": "^2.36.0",
+    "date-fns": "^4.4.0",
+    "isbot": "^5.1.36",
+    "preact": "^10.28.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^7.18.8",
+    "sqlite3": "^6.0.1"
   },
   "devDependencies": {
-    "@react-router/dev": "^7.1.5",
-    "@tailwindcss/vite": "^4.0.0",
-    "@types/js-yaml": "^4.0.9",
-    "@types/node": "^20.17.17",
-    "@types/react": "^19.0.1",
-    "@types/react-dom": "^19.0.1",
-    "react-router-devtools": "^1.1.0",
-    "tailwindcss": "^4.0.0",
-    "typescript": "^5.7.3",
-    "vite": "^5.4.11",
-    "vite-tsconfig-paths": "^5.1.4"
+    "@react-router/dev": "^7.18.8",
+    "@types/node": "^22",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.3"
+  },
+  "overrides": {
+    "tar": "^8.2.2"
   }
 }

@@ -1,9 +1,11 @@
 .DS_Store
+.env
 /node_modules/
 
 # React Router
 /.react-router/
 /build/
 
-# Database
+# Local data: the SQLite database and uploaded employee photos (data/uploads)
+/data/
 *.sqlite
